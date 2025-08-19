@@ -1,0 +1,21 @@
+# VS Code
+.vscode/
+
+# Diretórios de build
+bin/
+lib/
+
+# Arquivos compilados
+*.class
+
+# Logs
+*.log
+
+# Arquivos de pacotes
+*.jar
+*.war
+*.ear
+
+# Sistema
+.DS_Store
+Thumbs.db
